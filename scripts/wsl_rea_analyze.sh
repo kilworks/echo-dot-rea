@@ -5,8 +5,8 @@ ROOT="$HOME/rea-echo"
 export PATH="$ROOT/node/bin:$ROOT/jdk/bin:$PATH"
 export JAVA_HOME="$ROOT/jdk"
 export GHIDRA_INSTALL_DIR="$ROOT/ghidra_12.1.4_PUBLIC"
-TARGET="${1:-/mnt/c/Users/user/echo-re/targets/alexad}"
-OUT="/mnt/c/Users/user/echo-re"
+TARGET="${1:-/mnt/c/Users/$USER/echo-re/targets/alexad}"
+OUT="/mnt/c/Users/$USER/echo-re"
 log(){ echo "[$(date +%H:%M:%S)] $*"; }
 
 log "load-image on $TARGET (first run = Ghidra import+analysis, slow)..."

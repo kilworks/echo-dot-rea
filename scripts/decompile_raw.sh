@@ -5,8 +5,8 @@
 ROOT="$HOME/rea-echo"
 export JAVA_HOME="$ROOT/jdk"; export PATH="$JAVA_HOME/bin:$PATH"
 GH="$ROOT/ghidra_12.1.4_PUBLIC/support/analyzeHeadless"
-SCRIPTDIR="/mnt/c/Users/user/echo-re-repo/scripts"
-OUT="/mnt/c/Users/user/echo-re/decomp"
+SCRIPTDIR="/mnt/c/Users/$USER/echo-re-repo/scripts"
+OUT="/mnt/c/Users/$USER/echo-re/decomp"
 PROJ="$ROOT/gproj_raw"
 mkdir -p "$OUT" "$PROJ"
 

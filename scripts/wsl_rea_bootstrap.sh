@@ -30,7 +30,7 @@ log "java: $(java -version 2>&1 | head -1)"
 # 3. Ghidra (reuse the zip already downloaded on the Windows side)
 if [ ! -d "$ROOT/ghidra_12.1.4_PUBLIC" ]; then
   log "extracting Ghidra..."
-  unzip -q /mnt/c/Users/user/ghidra/ghidra_12.1.4.zip -d "$ROOT"
+  unzip -q /mnt/c/Users/$USER/ghidra/ghidra_12.1.4.zip -d "$ROOT"
 fi
 export GHIDRA_INSTALL_DIR="$ROOT/ghidra_12.1.4_PUBLIC"
 log "ghidra: $GHIDRA_INSTALL_DIR"
