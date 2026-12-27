@@ -15,7 +15,7 @@ Echo Dot 2nd gen, codename `biscuit`, model `AEOBC`.
 
 ## Why firmware and not the device
 
-The Echo Dot exposes no data path. Bluetooth is audio only (A2DP sink), there is no ADB, and the barrel/micro-USB is power only. Short of an eMMC/UART teardown, the only non-invasive source of the device code is the OTA image, which Amazon still serves in the clear from its CloudFront CDN.
+On stock Fire OS, the Echo Dot exposes no data path: Bluetooth is audio only (A2DP sink), there is no ADB, and the micro-USB port only supplies power. The same port does carry data in fastboot, which projects like LibreEcho and EchoMuse use to unlock the device. This project is static analysis only and never touches the device, so it works from the OTA image, which Amazon still serves in the clear from its CloudFront CDN.
 
 ## Pipeline
 
